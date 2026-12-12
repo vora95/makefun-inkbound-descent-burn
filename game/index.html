@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkbound Descent — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">✒ INKBOUND <span>DESCENT</span></div>
+    <div class="stat" id="stat-hp" title="Health">♥ 72/72</div>
+    <div class="stat gold" id="stat-gold" title="Gold">◉ 99</div>
+    <div class="stat" id="stat-floor" title="Floor">Floor 1 · The Sunken Archive</div>
+    <div class="stat" id="stat-deck" title="Cards in your deck">Deck 10</div>
+    <div class="relics" id="relics"></div>
+    <button class="icon-btn" id="btn-deckview" title="View deck (D)">🂡 Deck</button>
+    <button class="icon-btn" id="btn-mapview" title="View map (M)">🗺 Map</button>
+    <button class="icon-btn" id="btn-sound" title="Sound (S)">♪</button>
+    <button class="icon-btn" id="btn-restart" title="New run (R)">↻ Run</button>
+  </header>
+  <main id="stage"></main>
+  <footer id="hintbar">Click a card, then a target · keys 1–9 play cards · <b>Space</b> end turn · <b>D</b> deck · <b>M</b> map · every run is a fresh descent</footer>
+</div>
+<div id="overlay" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
